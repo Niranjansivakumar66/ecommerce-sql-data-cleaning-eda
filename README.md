@@ -68,7 +68,7 @@ Explored the cleaned data across three angles:
 
  ## 📬 Connect
 
-If you found this useful or have feedback, feel free to connect with me on [LinkedIn](#) or check out my other projects on [GitHub](#).
+If you found this useful or have feedback, feel free to connect with me on [LinkedIn](#) or check out my other projects on [GitHub](https://github.com/Niranjansivakumar66).
 
 ---
 
