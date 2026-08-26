@@ -66,13 +66,10 @@ Explored the cleaned data across three angles:
 
 - MySQL (window functions, CASE statements, date parsing, aggregate functions, CTEs)
 
-## 📎 Dataset
+ ## 📬 Connect
 
-Synthetic e-commerce order data (customer name, age, city, category, price,
-quantity, order date, payment mode, rating, discount %) — intentionally
-generated with realistic data quality issues for practice purposes.
+If you found this useful or have feedback, feel free to connect with me on [LinkedIn](#) or check out my other projects on [GitHub](#).
 
 ---
 
-*If you spot ways to extend this analysis (cohort analysis, RFM segmentation,
-customer lifetime value, etc.) — feel free to fork and build on it.*
+ 
